@@ -1,0 +1,1307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal International University</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #101e38;
+  --navy2: #1c3152;
+  --gold: #c9a45c;
+  --gold-light: #ead5a5;
+  --white: #fff;
+  --cream: #f7f6f2;
+  --text: #59677c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--navy);
+  overflow-x: hidden;
+}
+
+a { text-decoration: none; color: inherit; }
+
+.container {
+  width: min(1160px, 90%);
+  margin: auto;
+}
+
+.section { padding: 95px 0; }
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 14px;
+}
+
+.heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 48px;
+}
+
+.heading h2 {
+  font: 700 clamp(32px, 4vw, 46px) 'Playfair Display', serif;
+  margin-bottom: 15px;
+}
+
+.heading p {
+  color: var(--text);
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* TOP BAR */
+
+.topbar {
+  background: #0a1529;
+  color: #dce2ed;
+  padding: 10px 5%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12px;
+}
+
+/* NAVIGATION */
+
+.navbar {
+  height: 82px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 5px 25px #101e3810;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: var(--navy);
+  color: var(--gold-light);
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  font: 800 25px 'Playfair Display', serif;
+}
+
+.brand h2 {
+  font: 700 17px 'Playfair Display', serif;
+}
+
+.brand small {
+  color: var(--gold);
+  display: block;
+  letter-spacing: 2px;
+  font-size: 9px;
+  margin-top: 4px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-links a {
+  font-size: 12px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.nav-links a:hover { color: var(--gold); }
+
+.btn {
+  display: inline-block;
+  padding: 14px 23px;
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 800;
+  font-size: 13px;
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: white;
+  transform: translateY(-3px);
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 0;
+  color: var(--navy);
+  font-size: 27px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 660px;
+  display: flex;
+  align-items: center;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(8,21,42,.96), rgba(8,21,42,.55)),
+    url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1900&q=85')
+    center/cover;
+}
+
+.hero-content { max-width: 730px; }
+
+.hero-tag {
+  color: var(--gold-light);
+  font-weight: 800;
+  letter-spacing: 4px;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font: 800 clamp(43px, 6vw, 76px)/1.1 'Playfair Display', serif;
+  margin-bottom: 25px;
+}
+
+.hero h1 span { color: var(--gold-light); }
+
+.hero p {
+  color: #d8dfeb;
+  line-height: 1.9;
+  max-width: 590px;
+  font-size: 15px;
+  margin-bottom: 32px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+}
+
+.btn-outline {
+  display: inline-block;
+  padding: 14px 23px;
+  border: 1px solid white;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 4px;
+  transition: .3s;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: var(--navy);
+}
+
+/* STATISTICS */
+
+.stats {
+  background: var(--navy);
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  padding: 36px 5%;
+  gap: 20px;
+}
+
+.stat { text-align: center; color: white; }
+
+.stat h2 {
+  font: 700 37px 'Playfair Display', serif;
+  color: var(--gold-light);
+}
+
+.stat p {
+  color: #c8d1df;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-image { position: relative; }
+
+.about-image img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.about-label {
+  position: absolute;
+  right: -15px;
+  bottom: -20px;
+  padding: 20px 25px;
+  background: var(--gold);
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.about-content h2 {
+  font: 700 43px 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 17px;
+}
+
+.about-list {
+  list-style: none;
+  margin: 25px 0;
+}
+
+.about-list li {
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.about-list li::before {
+  content: "✓";
+  color: var(--gold);
+  margin-right: 12px;
+  font-weight: 900;
+}
+
+/* FACULTIES */
+
+.faculties { background: var(--cream); }
+
+.faculty-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 23px;
+}
+
+.faculty-card {
+  padding: 33px 27px;
+  background: white;
+  border-bottom: 3px solid transparent;
+  box-shadow: 0 10px 30px #101e3808;
+  transition: .35s;
+}
+
+.faculty-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--gold);
+}
+
+.faculty-icon {
+  width: 58px;
+  height: 58px;
+  background: #f4eddf;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 26px;
+  margin-bottom: 22px;
+}
+
+.faculty-card h3 {
+  font: 700 22px 'Playfair Display', serif;
+  margin-bottom: 12px;
+}
+
+.faculty-card p {
+  font-size: 13px;
+  color: var(--text);
+  line-height: 1.8;
+}
+
+.faculty-card a {
+  display: inline-block;
+  color: #a47b35;
+  font-size: 12px;
+  font-weight: 800;
+  margin-top: 20px;
+}
+
+/* PROGRAMS */
+
+.program-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.program-card {
+  border: 1px solid #e9edf2;
+  padding: 28px;
+  border-radius: 5px;
+  transition: .3s;
+}
+
+.program-card:hover {
+  border-color: var(--gold);
+  box-shadow: 0 12px 30px #101e3810;
+  transform: translateY(-5px);
+}
+
+.program-card span {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.program-card h3 {
+  font: 700 21px 'Playfair Display', serif;
+  margin: 12px 0;
+}
+
+.program-card p {
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* VC MESSAGE */
+
+.vc {
+  background: var(--navy);
+  color: white;
+}
+
+.vc-grid {
+  display: grid;
+  grid-template-columns: 330px 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.vc-grid img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border: 5px solid #ffffff20;
+}
+
+.vc-content h2 {
+  font: 700 39px 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+
+.vc-content p {
+  color: #d1d9e6;
+  line-height: 1.9;
+  margin-bottom: 17px;
+  font-size: 14px;
+}
+
+.vc-signature {
+  font: 700 25px 'Playfair Display', serif;
+  color: var(--gold-light);
+  margin-top: 25px;
+}
+
+/* FACULTY MEMBERS */
+
+.faculty-members { background: var(--cream); }
+
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+}
+
+.member-card {
+  background: white;
+  text-align: center;
+  overflow: hidden;
+  box-shadow: 0 10px 30px #101e380b;
+  transition: .3s;
+}
+
+.member-card:hover { transform: translateY(-7px); }
+
+.member-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.member-info { padding: 22px; }
+
+.member-info h3 {
+  font: 700 21px 'Playfair Display', serif;
+  margin-bottom: 7px;
+}
+
+.member-info p {
+  color: #a47b35;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* CAMPUS */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 16px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 4px;
+  transition: .35s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.025);
+  filter: brightness(.8);
+}
+
+/* ADMISSION */
+
+.admission {
+  background:
+    linear-gradient(90deg, rgba(9,22,43,.96), rgba(9,22,43,.85)),
+    url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1800&q=85')
+    center/cover;
+  color: white;
+}
+
+.admission-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.admission-info h2 {
+  font: 700 44px 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+
+.admission-info p {
+  color: #d3dce9;
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+.admission-form {
+  background: white;
+  color: var(--navy);
+  padding: 35px;
+  border-radius: 5px;
+}
+
+.admission-form h3 {
+  font: 700 26px 'Playfair Display', serif;
+  margin-bottom: 22px;
+}
+
+.form-group { margin-bottom: 15px; }
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e1e5eb;
+  outline: none;
+  border-radius: 3px;
+  background: #fafbfc;
+  font: 13px 'DM Sans', sans-serif;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--gold);
+}
+
+.form-group textarea {
+  height: 95px;
+  resize: vertical;
+}
+
+.admission-form button { width: 100%; }
+
+/* NEWS */
+
+.news { background: var(--cream); }
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 24px;
+}
+
+.news-card {
+  background: white;
+  overflow: hidden;
+  box-shadow: 0 10px 30px #101e380b;
+}
+
+.news-card img {
+  width: 100%;
+  height: 205px;
+  object-fit: cover;
+}
+
+.news-info { padding: 23px; }
+
+.news-info small {
+  color: var(--gold);
+  font-weight: 800;
+}
+
+.news-info h3 {
+  font: 700 21px 'Playfair Display', serif;
+  margin: 12px 0;
+}
+
+.news-info p {
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.contact-info h2 {
+  font: 700 39px 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+
+.contact-info > p {
+  color: var(--text);
+  line-height: 1.9;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.contact-item {
+  padding: 15px 0;
+  border-bottom: 1px solid #e8ebef;
+  font-size: 13px;
+}
+
+.contact-item strong { color: #a47b35; }
+
+.contact-form {
+  padding: 30px;
+  background: var(--cream);
+  border-radius: 5px;
+}
+
+.contact-form h3 {
+  font: 700 25px 'Playfair Display', serif;
+  margin-bottom: 22px;
+}
+
+/* FOOTER */
+
+.footer {
+  background: #09152a;
+  color: white;
+  padding: 65px 0 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 35px;
+  margin-bottom: 45px;
+}
+
+.footer h3 {
+  font: 700 20px 'Playfair Display', serif;
+  color: var(--gold-light);
+  margin-bottom: 18px;
+}
+
+.footer p, .footer a {
+  display: block;
+  color: #b9c4d4;
+  font-size: 13px;
+  line-height: 2.2;
+}
+
+.footer a:hover { color: var(--gold-light); }
+
+.footer-bottom {
+  border-top: 1px solid #ffffff20;
+  padding-top: 20px;
+  text-align: center;
+  color: #aeb9c9;
+  font-size: 12px;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: .7s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.back-top {
+  display: none;
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 45px;
+  height: 45px;
+  background: var(--gold);
+  color: var(--navy);
+  border: 0;
+  border-radius: 50%;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 999;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1000px) {
+  .nav-links {
+    position: absolute;
+    top: 82px;
+    left: 0;
+    width: 100%;
+    background: white;
+    display: none;
+    flex-direction: column;
+    padding: 25px;
+    gap: 22px;
+    box-shadow: 0 12px 25px #0001;
+  }
+
+  .nav-links.active { display: flex; }
+  .menu-toggle { display: block; }
+  .navbar > .btn { display: none; }
+
+  .about-grid, .admission-grid, .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vc-grid { grid-template-columns: 1fr; }
+  .vc-grid img { max-width: 400px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media(max-width: 650px) {
+  .topbar { justify-content: center; text-align: center; }
+  .hero { min-height: 570px; }
+  .stats { grid-template-columns: 1fr 1fr; }
+  .faculty-grid, .program-grid, .member-grid, .news-grid {
+    grid-template-columns: 1fr;
+  }
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+  .gallery-grid img { height: 155px; }
+  .about-content h2, .admission-info h2 { font-size: 34px; }
+  .admission-form { padding: 23px; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .section { padding: 70px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <span>✉ info@royalinternational.edu</span>
+  <span>☎ +92 300 1234567</span>
+  <span>Monday – Saturday | 9:00 AM – 4:00 PM</span>
+</div>
+
+<header class="navbar">
+  <a href="#home" class="brand">
+    <div class="brand-icon">R</div>
+    <div>
+      <h2>ROYAL INTERNATIONAL</h2>
+      <small>UNIVERSITY OF EXCELLENCE</small>
+    </div>
+  </a>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#faculties">Faculties</a>
+    <a href="#programs">Programs</a>
+    <a href="#campus">Campus</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <a href="#admission" class="btn">Apply Now ↗</a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content reveal">
+      <div class="hero-tag">WELCOME TO ROYAL INTERNATIONAL UNIVERSITY</div>
+      <h1>Discover Your Potential. <span>Define Your Future.</span></h1>
+      <p>
+        Empowering tomorrow's leaders through world-class education,
+        innovative research, professional development, and an
+        inspiring university experience.
+      </p>
+      <div class="hero-actions">
+        <a href="#programs" class="btn">Explore Programs ↗</a>
+        <a href="#about" class="btn-outline">Discover Our University</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATISTICS -->
+
+<section class="stats">
+  <div class="stat"><h2>25+</h2><p>Years of Excellence</p></div>
+  <div class="stat"><h2>12K+</h2><p>Students</p></div>
+  <div class="stat"><h2>120+</h2><p>Expert Faculty Members</p></div>
+  <div class="stat"><h2>40+</h2><p>Academic Programs</p></div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div class="about-image reveal">
+      <img src="https://images.unsplash.com/photo-1564981797816-1043664bf78d?auto=format&fit=crop&w=1000&q=85" alt="University campus">
+      <div class="about-label">KNOWLEDGE • INNOVATION • SUCCESS</div>
+    </div>
+
+    <div class="about-content reveal">
+      <div class="eyebrow">ABOUT OUR UNIVERSITY</div>
+      <h2>Where Knowledge Meets Opportunity</h2>
+      <p>
+        Royal International University is dedicated to providing
+        a high-quality academic experience that prepares students
+        for the challenges and opportunities of a changing world.
+      </p>
+      <p>
+        Through academic excellence, practical learning, research,
+        and industry engagement, we help students build the skills
+        and confidence needed to succeed.
+      </p>
+
+      <ul class="about-list">
+        <li>Innovative teaching and learning environment</li>
+        <li>Experienced academic professionals</li>
+        <li>Modern laboratories and digital resources</li>
+        <li>Career development and research opportunities</li>
+      </ul>
+
+      <a href="#faculties" class="btn">Explore Our Faculties →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FACULTIES -->
+
+<section class="section faculties" id="faculties">
+  <div class="container">
+    <div class="heading reveal">
+      <div class="eyebrow">ACADEMIC DEPARTMENTS</div>
+      <h2>Our Faculties</h2>
+      <p>Explore academic disciplines designed to develop knowledge, professional skills, and future opportunities.</p>
+    </div>
+
+    <div class="faculty-grid">
+      <article class="faculty-card reveal">
+        <div class="faculty-icon">💻</div>
+        <h3>Computer Science</h3>
+        <p>Explore software development, artificial intelligence, cybersecurity, and modern computing.</p>
+        <a href="#programs">VIEW PROGRAMS →</a>
+      </article>
+
+      <article class="faculty-card reveal">
+        <div class="faculty-icon">⚕</div>
+        <h3>Health Sciences</h3>
+        <p>Build professional knowledge in healthcare, nursing, public health, and medical sciences.</p>
+        <a href="#programs">VIEW PROGRAMS →</a>
+      </article>
+
+      <article class="faculty-card reveal">
+        <div class="faculty-icon">📊</div>
+        <h3>Business & Management</h3>
+        <p>Develop leadership, entrepreneurship, finance, marketing, and management capabilities.</p>
+        <a href="#programs">VIEW PROGRAMS →</a>
+      </article>
+
+      <article class="faculty-card reveal">
+        <div class="faculty-icon">⚖</div>
+        <h3>Law & Social Sciences</h3>
+        <p>Study legal systems, society, public policy, communication, and international relations.</p>
+        <a href="#programs">VIEW PROGRAMS →</a>
+      </article>
+
+      <article class="faculty-card reveal">
+        <div class="faculty-icon">🔬</div>
+        <h3>Natural Sciences</h3>
+        <p>Discover scientific principles through research, experimentation, and practical learning.</p>
+        <a href="#programs">VIEW PROGRAMS →</a>
+      </article>
+
+      <article class="faculty-card reveal">
+        <div class="faculty-icon">🏗</div>
+        <h3>Engineering</h3>
+        <p>Develop technical and problem-solving skills through engineering theory and practical projects.</p>
+        <a href="#programs">VIEW PROGRAMS →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DEGREE PROGRAMS -->
+
+<section class="section" id="programs">
+  <div class="container">
+    <div class="heading reveal">
+      <div class="eyebrow">FIND YOUR PATH</div>
+      <h2>Popular Degree Programs</h2>
+      <p>Choose an academic pathway that matches your interests and career ambitions.</p>
+    </div>
+
+    <div class="program-grid">
+      <article class="program-card reveal">
+        <span>UNDERGRADUATE</span>
+        <h3>BS Computer Science</h3>
+        <p>Build foundations in programming, computing, software engineering, and technology.</p>
+      </article>
+
+      <article class="program-card reveal">
+        <span>UNDERGRADUATE</span>
+        <h3>BBA Business Administration</h3>
+        <p>Develop business knowledge, strategic thinking, management, and leadership skills.</p>
+      </article>
+
+      <article class="program-card reveal">
+        <span>UNDERGRADUATE</span>
+        <h3>BS Nursing</h3>
+        <p>Prepare for professional nursing practice through theoretical and clinical learning.</p>
+      </article>
+
+      <article class="program-card reveal">
+        <span>UNDERGRADUATE</span>
+        <h3>BS Psychology</h3>
+        <p>Explore human behaviour, mental processes, research, and psychological principles.</p>
+      </article>
+
+      <article class="program-card reveal">
+        <span>POSTGRADUATE</span>
+        <h3>MBA</h3>
+        <p>Advance professional expertise in business strategy, leadership, and management.</p>
+      </article>
+
+      <article class="program-card reveal">
+        <span>POSTGRADUATE</span>
+        <h3>MS Data Science</h3>
+        <p>Develop advanced skills in data analytics, machine learning, and intelligent systems.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- VICE CHANCELLOR -->
+
+<section class="section vc" id="leadership">
+  <div class="container vc-grid">
+    <img class="reveal" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=85" alt="University leadership portrait">
+
+    <div class="vc-content reveal">
+      <div class="eyebrow">LEADERSHIP MESSAGE</div>
+      <h2>A Message From Our Vice Chancellor</h2>
+      <p>
+        "A university is more than a place of education. It is a
+        community where ideas are developed, innovation is encouraged,
+        and future leaders are prepared."
+      </p>
+      <p>
+        Our commitment is to create an environment where students
+        and researchers can explore new possibilities, develop
+        their abilities, and contribute positively to society.
+      </p>
+      <div class="vc-signature">Vice Chancellor</div>
+      <strong>Royal International University</strong>
+    </div>
+  </div>
+</section>
+
+<!-- FACULTY MEMBERS -->
+
+<section class="section faculty-members" id="faculty">
+  <div class="container">
+    <div class="heading reveal">
+      <div class="eyebrow">OUR ACADEMIC TEAM</div>
+      <h2>Meet Our Faculty</h2>
+      <p>Learn from dedicated academic professionals who support student growth and achievement.</p>
+    </div>
+
+    <div class="member-grid">
+      <article class="member-card reveal">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=85" alt="Faculty member">
+        <div class="member-info">
+          <h3>James Wilson</h3>
+          <p>COMPUTER SCIENCE</p>
+        </div>
+      </article>
+
+      <article class="member-card reveal">
+        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=800&q=85" alt="Faculty member">
+        <div class="member-info">
+          <h3>Sarah Ahmed</h3>
+          <p>BUSINESS STUDIES</p>
+        </div>
+      </article>
+
+      <article class="member-card reveal">
+        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=85" alt="Faculty member">
+        <div class="member-info">
+          <h3>David Miller</h3>
+          <p>HEALTH SCIENCES</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CAMPUS GALLERY -->
+
+<section class="section" id="campus">
+  <div class="container">
+    <div class="heading reveal">
+      <div class="eyebrow">UNIVERSITY EXPERIENCE</div>
+      <h2>Explore Our Campus</h2>
+      <p>Discover the learning spaces and facilities that make university life inspiring.</p>
+    </div>
+
+    <div class="gallery-grid reveal">
+      <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=700&q=85" alt="University building">
+      <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=85" alt="University graduation">
+      <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=85" alt="Classroom">
+      <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=85" alt="Students learning">
+      <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=700&q=85" alt="University library">
+      <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=700&q=85" alt="Campus students">
+    </div>
+  </div>
+</section>
+
+<!-- ADMISSION -->
+
+<section class="section admission" id="admission">
+  <div class="container admission-grid">
+    <div class="admission-info reveal">
+      <div class="eyebrow">ADMISSIONS OPEN</div>
+      <h2>Your Future Begins Here</h2>
+      <p>
+        Take the next step toward your academic and professional goals.
+        Submit an admission inquiry to express your interest in
+        studying at Royal International University.
+      </p>
+    </div>
+
+    <form class="admission-form reveal" id="admissionForm">
+      <h3>Admission Application Inquiry</h3>
+
+      <div class="form-group">
+        <input type="text" name="student" placeholder="Full Student Name" required>
+      </div>
+
+      <div class="form-group">
+        <input type="email" name="email" placeholder="Email Address" required>
+      </div>
+
+      <div class="form-group">
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+      </div>
+
+      <div class="form-group">
+        <select name="degree" required>
+          <option value="">Select Degree Program</option>
+          <option>BS Computer Science</option>
+          <option>BBA Business Administration</option>
+          <option>BS Nursing</option>
+          <option>BS Psychology</option>
+          <option>MBA</option>
+          <option>MS Data Science</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <select name="level" required>
+          <option value="">Select Study Level</option>
+          <option>Undergraduate</option>
+          <option>Postgraduate</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn">Submit Application Inquiry →</button>
+    </form>
+  </div>
+</section>
+
+<!-- NEWS -->
+
+<section class="section news" id="news">
+  <div class="container">
+    <div class="heading reveal">
+      <div class="eyebrow">UNIVERSITY UPDATES</div>
+      <h2>Latest News & Events</h2>
+      <p>Stay informed about academic activities, research, and university events.</p>
+    </div>
+
+    <div class="news-grid">
+      <article class="news-card reveal">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=85" alt="Graduation">
+        <div class="news-info">
+          <small>UNIVERSITY EVENT</small>
+          <h3>Annual Graduation Ceremony</h3>
+          <p>Celebrating the achievements and academic journeys of our graduating students.</p>
+        </div>
+      </article>
+
+      <article class="news-card reveal">
+        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=85" alt="Research event">
+        <div class="news-info">
+          <small>RESEARCH & INNOVATION</small>
+          <h3>Innovation and Research Summit</h3>
+          <p>Bringing students and academic professionals together to exchange new ideas.</p>
+        </div>
+      </article>
+
+      <article class="news-card reveal">
+        <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=85" alt="Student event">
+        <div class="news-info">
+          <small>STUDENT LIFE</small>
+          <h3>Welcome Week Activities</h3>
+          <p>Helping new students connect with campus life and the university community.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info reveal">
+      <div class="eyebrow">CONTACT OUR UNIVERSITY</div>
+      <h2>Let's Connect</h2>
+      <p>
+        Contact our university team for information about programs,
+        admissions, campus facilities, and academic opportunities.
+      </p>
+
+      <div class="contact-item"><strong>Address:</strong> Your University Address, Karachi, Pakistan</div>
+      <div class="contact-item"><strong>Phone:</strong> +92 300 1234567</div>
+      <div class="contact-item"><strong>Email:</strong> info@royalinternational.edu</div>
+      <div class="contact-item"><strong>Office Hours:</strong> Monday – Saturday, 9 AM – 4 PM</div>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm">
+      <h3>Send an Inquiry</h3>
+
+      <div class="form-group">
+        <input type="text" name="name" placeholder="Your Name" required>
+      </div>
+
+      <div class="form-group">
+        <input type="email" name="email" placeholder="Email Address" required>
+      </div>
+
+      <div class="form-group">
+        <input type="text" name="subject" placeholder="Subject" required>
+      </div>
+
+      <div class="form-group">
+        <textarea name="message" placeholder="Your Message" required></textarea>
+      </div>
+
+      <button type="submit" class="btn">Send Message →</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>ROYAL INTERNATIONAL</h3>
+        <p>Empowering students through education, innovation, research, and professional development.</p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#about">About University</a>
+        <a href="#faculties">Faculties</a>
+        <a href="#programs">Programs</a>
+      </div>
+
+      <div>
+        <h3>Student Links</h3>
+        <a href="#admission">Admissions</a>
+        <a href="#campus">Campus Gallery</a>
+        <a href="#news">News & Events</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <p>Karachi, Pakistan</p>
+        <p>+92 300 1234567</p>
+        <p>info@royalinternational.edu</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © <span id="year"></span> Royal International University. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script>
+// MOBILE NAVIGATION
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+  menuToggle.textContent =
+    navLinks.classList.contains("active") ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+    menuToggle.textContent = "☰";
+  });
+});
+
+// SCROLL ANIMATIONS
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+
+// BACK TO TOP
+
+const backTop = document.getElementById("backTop");
+
+window.addEventListener("scroll", () => {
+  backTop.style.display = window.scrollY > 400 ? "block" : "none";
+});
+
+backTop.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+
+// CURRENT YEAR
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+// ADMISSION FORM DEMO
+
+document.getElementById("admissionForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const student = this.elements.student.value.trim();
+
+  alert("Thank you, " + student +
+    "! Your admission inquiry has been submitted in this demo.");
+
+  this.reset();
+});
+
+// CONTACT FORM DEMO
+
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  alert("Thank you! Your message has been submitted in this demo.");
+
+  this.reset();
+});
+</script>
+
+</body>
+</html>
